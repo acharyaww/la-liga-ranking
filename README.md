@@ -1,6 +1,6 @@
 # La Liga Ranking
 
-End-of-season team ranking for the 2021–22 La Liga based on 760 match records (38 matches × 20 teams).
+End-of-season team ranking for the **2020–21** La Liga based on 760 match records (38 matches × 20 teams). The dataset includes Huesca, Valladolid, and Eibar — all three relegated at the end of 2020–21 — confirming the season.
 
 ## Approach
 
